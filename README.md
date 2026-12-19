@@ -44,4 +44,4 @@ Also: [Online exam portal: Jenkins → Terraform → EKS](https://github.com/sam
 
 ---
 
-📫 **Contact:** [your-email@example.com] · [LinkedIn URL] · [Upwork / Calendly URL]
+📫 **Contact:** [samiselim75@gmail.com · [https://www.linkedin.com/in/sami-abdelaziz-selim-/] 
